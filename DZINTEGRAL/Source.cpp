@@ -60,24 +60,24 @@ int main()
 
         std::cout << "n = " << n << ":\n";
 
-        std::cout << "Средние прямоугольники: I = " << IntegralMid << ", E = " << POGRESHTNOSTMID;
+        std::cout << "Средние прямоугольники: (Integral) = " << IntegralMid << ", (Error) = " << POGRESHTNOSTMID;
         if (n > 4)
         {
-            std::cout << ", Ratio = " << (MidUgal / POGRESHTNOSTMID);
+            std::cout << ", (MiniPograshnosti) = " << (MidUgal / POGRESHTNOSTMID);
         }
         std::cout << "\n";
 
-        std::cout << "Трапеции: I = " << IntegralTrapecia << ", E = " << POGRESHTNOSTTrapecia;
+        std::cout << "Трапеции: (Integral) = " << IntegralTrapecia << ", (Error) = " << POGRESHTNOSTTrapecia;
         if (n > 4)
         {
-            std::cout << ", Ratio = " << (Trapecia / POGRESHTNOSTTrapecia);
+            std::cout << ", (MiniPograshnosti) = " << (Trapecia / POGRESHTNOSTTrapecia);
         }
         std::cout << "\n";
 
-        std::cout << "Симпсон: I = " << IntegralGomerSimpson << ", E = " << POGRESHTNOSTGomerSimpson;
+        std::cout << "Симпсон: (Integral) = " << IntegralGomerSimpson << ", (Error) = " << POGRESHTNOSTGomerSimpson;
         if (n > 4)
         {
-            std::cout << ", Ratio = " << (GomerSimpson / POGRESHTNOSTGomerSimpson);
+            std::cout << ", (MiniPograshnosti) = " << (GomerSimpson / POGRESHTNOSTGomerSimpson);
         }
         std::cout << "\n\n";
 
